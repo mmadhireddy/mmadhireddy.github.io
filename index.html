@@ -362,17 +362,16 @@
     <p class="header-meta">Raleigh, North Carolina <span class="dot">·</span> AWS Certified Solutions Architect – Associate</p>
     <h1>MADHU REDDY</h1>
     <hr />
-    <p class="hero-role">Software Engineering Lead — Java &amp; cloud-native microservices</p>
+    <p class="hero-role">Software Engineering Lead — Java Microservices &amp; Agentic AI</p>
     <p class="hero-lede">
-      I lead teams at LexisNexis, modernizing legacy
-      Spring&nbsp;/ Oracle identity and access-management services into <strong>Java&nbsp;21 / Micronaut
+I lead 10+ engineers across two teams at LexisNexis, modernizing the legacy
+      Spring&nbsp;/ Oracle identity platform behind ~3M sign-ins a week into <strong>Java&nbsp;21 / Micronaut
       microservices on AWS</strong> — while keeping the legacy estate secure and running.
-      I love leading, and I love building: you’ll find me setting direction, mentoring engineers
-      and reviewing designs, <strong>and deep in the code myself</strong> — designing, developing
-      and debugging services as a hands-on individual contributor. My work is
-      grounded in production data: it has turned a ~$13K/month database proposal into a
-      <strong>~$32/month architecture</strong>, and root-caused a 558K-item processing backlog down
-      to the replica switchover behind it.
+      I bring AI into everyday delivery with coding agents and custom MCP servers, and I stay
+      hands-on: <strong>deep in the code myself</strong> — designing, developing and debugging
+      services as a hands-on individual contributor. My work is grounded in production data:
+      it has turned a ~$13K/month database proposal into a <strong>~$32/month architecture</strong>,
+      and root-caused a 558K-item processing backlog down to the replica switchover behind it.
     </p>
     <div class="hero-ctas">
       <a class="btn btn-primary btn-xl" href="#highlights">Get Started</a>
@@ -408,6 +407,10 @@
         <div class="num mig">Cookie <span aria-hidden="true">→</span> JWT <span aria-hidden="true">&amp;</span> delegated access</div>
         <div class="lbl">Security — modernized authentication from cookie-based sessions to JWT-based auth, plus delegated-access REST APIs with dual-identity audit logging, events streamed via Kinesis Firehose to S3 and queried with Glue &amp; Athena</div>
       </div>
+      <div class="stat wide" role="listitem">
+        <div class="num mig">0% <span aria-hidden="true">→</span> 88%</div>
+        <div class="lbl">Agentic AI — AI co-authored commits rose from 0% to 88% of all commits in 2026; Claude Code agents implement stories end to end (spec, code, tests, PR), backed by two Python MCP servers: a read-only Oracle server with 20 tools and a code navigator mapping 98% of 541 stored-procedure wrappers across ~9,000 Java files</div>
+      </div>
     </div>
   </div>
 </section>
@@ -417,7 +420,30 @@
   <div class="container">
     <h2>Selected Impact</h2>
     <hr />
-    <p class="sec-sub">Three pieces of work that show how I operate: measure first, design from the data, and prove it in production.</p>
+    <p class="sec-sub">Four pieces of work that show how I operate: measure first, design from the data, and prove it in production.</p>
+
+    <article class="case reveal">
+      <span class="tag">Agentic AI · LexisNexis</span>
+      <h3>Agents that ship stories</h3>
+      <p>
+        I led the team building Claude Code agents that implement Azure DevOps stories end to end —
+        spec, Micronaut code, JUnit 5 tests to Jacoco targets, and the pull request — with parallel
+        reviewer agents checking acceptance criteria, conventions, tests and security before an
+        engineer approves. AI adoption followed: AI co-authored commits rose from 0% to 88% of all
+        commits between January and November 2026.
+      </p>
+      <div class="pct-row">
+        <div class="pct"><div class="v">88%</div><div class="d">of all commits AI co-authored, up from 0% in January 2026</div></div>
+        <div class="pct"><div class="v">98%</div><div class="d">of 541 stored-procedure wrappers mapped to Java code &amp; REST endpoints</div></div>
+      </div>
+      <p>
+        Underneath it sit two Python MCP servers I built: a read-only Oracle server with 20 tools,
+        and the WAM Legacy Navigator, which traces stored procedure → Java → REST endpoint across
+        ~9,000 Java files, extracts PL/SQL contracts and error mappings, and ranks the migration
+        into waves.
+      </p>
+      <div class="stackline">Claude Code · MCP (Python) · Azure DevOps · JUnit 5 · Jacoco · tree-sitter · SQLite · Oracle</div>
+    </article>
 
     <article class="case reveal">
       <span class="tag">Data-driven architecture · LexisNexis</span>
@@ -518,14 +544,20 @@
       <div class="service-box reveal">
         <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg></span>
         <h3>Security &amp; Identity</h3>
-        <p>Identity and access management is my home turf: modernized authentication from cookie-based sessions to JWT, customer login and security APIs, delegated access with dual-identity audit logging, and ongoing vulnerability remediation.</p>
-        <div class="tags"><span>JWT</span> <span>OAuth 2.0</span> <span>OpenID Connect</span> <span>SAML</span> <span>MFA</span> <span>Audit logging</span> <span>Vuln remediation</span></div>
+        <p>Identity and access management is my home turf: modernized authentication from cookie-based sessions to JWT, customer login and security APIs, delegated access with dual-identity audit logging — and led the response to five security incidents in three weeks, tracing attacker activity across Splunk, CloudWatch, WAF and Oracle audit data, with ongoing CVE remediation.</p>
+        <div class="tags"><span>JWT</span> <span>OAuth 2.0</span> <span>OpenID Connect</span> <span>SAML</span> <span>MFA</span> <span>Audit logging</span> <span>Incident response</span> <span>AWS WAF</span> <span>Secrets management</span> <span>CVE remediation</span></div>
       </div>
       <div class="service-box reveal">
         <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg></span>
         <h3>Delivery &amp; Observability</h3>
         <p>Jenkins pipelines promoting dev → cert → prod, GitOps on Kubernetes, and CloudWatch / Coralogix / OpenTelemetry pipelines I’ve debugged end to end.</p>
-        <div class="tags"><span>Jenkins</span> <span>Argo CD</span> <span>Helm</span> <span>Terraform</span> <span>CloudWatch</span> <span>OpenTelemetry</span> <span>JUnit 5</span> <span>SonarQube</span></div>
+        <div class="tags"><span>Jenkins</span> <span>Argo CD</span> <span>Helm</span> <span>Terraform</span> <span>CloudWatch</span> <span>Splunk</span> <span>OpenTelemetry</span> <span>JUnit 5</span> <span>SonarQube</span></div>
+      </div>
+      <div class="service-box reveal">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg></span>
+        <h3>AI &amp; Agentic Engineering</h3>
+        <p>Coding agents in everyday delivery: Claude Code agents that take a story from spec to pull request, multi-agent orchestration with parallel reviewers and approval gates, and custom MCP servers that put Oracle, GitHub, Azure DevOps, Splunk, Coralogix and Wiz at agents’ fingertips.</p>
+        <div class="tags"><span>Claude Code</span> <span>OpenAI Codex</span> <span>GitHub Copilot</span> <span>MCP servers</span> <span>Multi-agent orchestration</span> <span>Agent skills</span> <span>Prompt engineering</span></div>
       </div>
     </div>
 
@@ -573,7 +605,7 @@
     <div class="jobs" id="jobs">
       <article class="job open reveal">
         <button class="job-head" type="button" aria-expanded="true">
-          <span class="job-dates">Dec 2019 — Present</span>
+          <span class="job-dates">Dec 2023 — Present</span>
           <span>
             <span class="job-title">LexisNexis<span class="current-badge">Current</span></span>
             <span class="job-co">Legal &amp; professional information solutions · Raleigh, NC</span>
@@ -581,33 +613,38 @@
           <span class="chev" aria-hidden="true">+</span>
         </button>
         <div class="job-body">
-          <p class="subrole">Software Engineering Lead</p>
+          <p class="subrole">Software Engineering Lead — Dec 2023 – Present</p>
           <ul>
-            <li><strong>Team leadership &amp; hands-on delivery:</strong> Lead modernization and legacy-services teams — setting goals, guiding technical strategy and design reviews, mentoring engineers, and monitoring delivery against plan — while staying hands-on as an individual contributor, designing and building services myself.</li>
+            <li><strong>Team leadership &amp; hands-on delivery:</strong> Lead 10+ engineers across two teams — a modernization squad and a legacy-services team — setting goals, guiding technical strategy and design reviews, mentoring engineers, and monitoring delivery against plan — while staying hands-on as an individual contributor, designing and building services myself.</li>
+            <li><strong>Agentic story delivery:</strong> Led the team in building Claude Code agents that implement Azure DevOps stories end to end — spec, Micronaut code, JUnit 5 tests to Jacoco targets and the pull request — with parallel reviewer agents checking acceptance criteria, conventions, tests and security before an engineer approves.</li>
+            <li><strong>MCP servers:</strong> Built a read-only Oracle MCP server (Python, oracledb) with connection pooling, SELECT-only enforcement, timeouts, row limits and audit logging, and the WAM Legacy Navigator MCP (tree-sitter, SQLite) that traces stored procedure → Java → REST endpoint, extracts PL/SQL contracts and error mappings, and ranks the migration into waves.</li>
+            <li><strong>Security incident response:</strong> Led the response to 5 security incidents in 3 weeks — account takeover, authentication bypass, credential stuffing and phishing from a compromised account — tracing attacker activity across Splunk, CloudWatch, WAF and Oracle audit data, and wrote the evidence reports and WAF containment recommendations.</li>
+            <li><strong>Security remediation:</strong> Shipped fixes to the legacy login and service APIs: current-password check and lockout on expired-password changes, app-server connector locked to loopback with a secret, signing seeds moved to per-environment secrets, allow-listed credentials on service write APIs, open-redirect fixes and container CVE patches.</li>
+            <li><strong>Production support:</strong> Own production support for my teams’ services and wrote 10 RCAs since July 2026 — e.g. a 6–12× traffic surge that drove the primary Oracle database to 100% CPU and forced a failover, and a stored-procedure regression behind a ~$1.5K/day cost spike; built pipeline health monitors as agent skills.</li>
             <li><strong>Platform modernization:</strong> Hands-on replatforming of legacy Java 11 Spring/Jetty, Servlet/JSP and Oracle PL/SQL services into Java 21 / Micronaut 4 microservices using hexagonal architecture, validating behavioral parity against the legacy flows before cutover.</li>
             <li><strong>Authentication modernization:</strong> Modernized the authentication process from cookie-based sessions to JWT-based authentication — moving to stateless, token-based auth better suited to distributed microservices and APIs.</li>
-            <li><strong>Delegated access &amp; audit:</strong> Build secure delegated-access REST APIs on DynamoDB that let support users act on a customer’s behalf while recording both identities, with audit events streamed through Kinesis Firehose to S3 and queried with Glue and Athena.</li>
+            <li><strong>Delegated access &amp; audit:</strong> Build secure delegated-access REST APIs on DynamoDB (6 live in production) that let support users act on a customer’s behalf while recording both identities, with audit events streamed through Kinesis Firehose to S3 and queried with Glue and Athena.</li>
             <li><strong>Data-driven architecture:</strong> Led the migration design for a large Oracle-backed identity store serving millions of requests per day, sizing a DynamoDB design and CDC migration path (AWS DMS, Kinesis) from production traffic and data analysis.</li>
             <li><strong>Event-driven processing:</strong> Support an event-driven enrichment pipeline (SQS, ECS, DynamoDB, Oracle) — investigating failure patterns across the error store, logs and database, and publishing RCAs.</li>
             <li><strong>Legacy sustainment:</strong> Direct regular enhancements, bug fixes and security-vulnerability remediation for the legacy identity and access-management services.</li>
             <li><strong>Cloud &amp; observability:</strong> Deploy containerized services on ECS Fargate, provisioned via CloudFormation and Terraform, promoted through dev, cert and prod with Jenkins; build CloudWatch Logs Insights queries, metrics and alarms, and mapped the Coralogix / OpenTelemetry log pipelines.</li>
             <li><strong>Agile delivery:</strong> Run 2-week Scrum sprints and own the backlog in Azure DevOps — stories with acceptance criteria, sprint health and metrics such as feature cycle time for leadership reviews.</li>
           </ul>
-          <p class="subrole">Senior Software Engineer</p>
+          <p class="subrole">Senior Software Engineer — Feb 2022 – Nov 2023</p>
           <ul>
             <li><strong>Search replatform:</strong> Worked on moving document loading and indexing onto Apache Solr running on Amazon EKS.</li>
             <li><strong>MarkLogic migration:</strong> Migrated MarkLogic data to Amazon DocumentDB, rewriting the data-access and processing logic end to end.</li>
             <li><strong>Oracle → PostgreSQL:</strong> Moved an on-prem Oracle database to PostgreSQL on AWS in a publish/subscribe model — designed the data model and built consumers ingesting from the enterprise Data Lake.</li>
             <li><strong>GitOps deployments:</strong> Deployed search services to EKS with Helm charts and Argo CD for declarative, repeatable releases.</li>
           </ul>
-          <p class="subrole">Software Engineer III</p>
+          <p class="subrole">Software Engineer III — Dec 2019 – Jan 2022</p>
           <ul>
             <li><strong>Secure APIs:</strong> Built customer-facing login and security REST APIs as Micronaut microservices, plus Spring / Spring Boot services with multithreading and NoSQL data stores.</li>
             <li><strong>Serverless &amp; IaC:</strong> Authored CloudFormation templates for SQS, Lambda and EC2; wrote Python Lambda functions processing SQS messages.</li>
             <li><strong>Monitoring &amp; support:</strong> Configured CloudWatch alarms on CPU, disk and server health; deployed releases to AWS and provided production support.</li>
             <li><strong>CI/CD &amp; testing:</strong> Wrote JUnit suites and Jenkins jobs in Groovy to automate builds, tests and deployments.</li>
           </ul>
-          <div class="techline">Java 21 · Micronaut 4 · Spring · JWT · AWS (ECS Fargate, EKS, DynamoDB, SQS, Lambda, DMS, Kinesis) · Oracle · PostgreSQL · Solr · Kubernetes · Terraform · Jenkins</div>
+          <div class="techline">Java 21 · Micronaut 4 · Spring · JWT · AWS (ECS Fargate, EKS, DynamoDB, SQS, Lambda, DMS, Kinesis) · Oracle · PostgreSQL · Solr · Kubernetes · Terraform · Jenkins · Splunk · Jacoco · Claude Code · OpenAI Codex · MCP (Python) · tree-sitter</div>
         </div>
       </article>
 
@@ -714,7 +751,7 @@
       <div class="service-box principle reveal">
         <span class="n">/ 01</span>
         <h3>Lead from the code</h3>
-        <p>I don’t lead from the sidelines. I stay hands-on as an individual contributor — designing services, writing Java, reviewing code and debugging production — so my direction is grounded in how the systems actually work, and my team sees me building with them, not just assigning work.</p>
+        <p>I don’t lead from the sidelines. I stay hands-on as an individual contributor — designing services, writing Java, reviewing code and debugging production — so my direction is grounded in how the systems actually work. And I build the tools that make the team faster: agents that take a story from spec to pull request, and pipeline health monitors packaged as agent skills.</p>
       </div>
       <div class="service-box principle reveal">
         <span class="n">/ 02</span>
@@ -795,7 +832,7 @@
   <span class="foot-name">Madhu Reddy</span>
   <span>© 2026 Madhu Reddy</span>
   <span class="foot-line">itsmadhu.com · Raleigh, NC</span>
-  <span class="foot-line">Last updated: November 29, 2026</span>
+  <span class="foot-line">Last updated: December 5, 2026</span>
 </footer>
 
 <script>
